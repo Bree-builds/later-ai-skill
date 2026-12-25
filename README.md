@@ -24,15 +24,27 @@ Later 是一个基于 AI Agent 的个人影视收藏与观影记录产品。通�
 
 ### Core Experience · 核心体验
 
-\<p align="center">   \<img src="screenshots/01-watchlist.png" width="30%" />   \<img src="screenshots/02-ticket-collection.png" width="30%" />   \<img src="screenshots/03-viewing-detail.png" width="30%" /> \</p>
+<p align="center">
+  <img src="screenshots/01-watchlist.png" width="30%" />
+  <img src="screenshots/02-ticket-collection.png" width="30%" />
+  <img src="screenshots/03-viewing-detail.png" width="30%" />
+</p>
 
-\<p align="center">   Watchlist 待看 · Ticket Collection 我的票根 · Viewing Journal 观影记录 \</p>
+<p align="center">
+  Watchlist · Ticket Collection · Viewing Journal
+</p>
 
 ### Key Features · 特色功能
 
-\<p align="center">   \<img src="screenshots/04-smart-search.png" width="30%" />   \<img src="screenshots/10-ticket-actions.png" width="30%" />   \<img src="screenshots/06-share-poster.png" width="30%" /> \</p>
+<p align="center">
+  <img src="screenshots/04-smart-search.png" width="30%" />
+  <img src="screenshots/10-ticket-actions.png" width="30%" />
+  <img src="screenshots/06-share-poster.png" width="30%" />
+</p>
 
-\<p align="center">   Smart Search 智能检索 · Ticket Management 票根管理 · Shareable Poster 长图分享 \</p>
+<p align="center">
+  Smart Search · Ticket Management · Shareable Poster
+</p>
 
 - **Smart Collection** — Retrieve media information and real posters with minimal input.
 - **Personal Journal** — Keep viewing dates, ratings and personal reflections.
