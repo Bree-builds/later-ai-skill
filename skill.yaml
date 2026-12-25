@@ -1,0 +1,5 @@
+name: "later_ai_skill"
+title: "Later · A Quiet Shelf"
+description: "An AI-powered personal media collection skill for discovering, saving, and journaling films and TV shows."
+category: "Entertainment"
+include_in_prompt: false
